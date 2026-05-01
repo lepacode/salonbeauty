@@ -1,0 +1,51 @@
+:root {
+    /* --- CONTROL DEL VIDEO --- */
+    /* Color 1: El de arriba a la izquierda */
+    --video-overlay-color-1: rgba(255, 226, 255, 0.674);
+    /* Color 2: El de abajo a la derecha */
+    --video-overlay-color-2: rgba(245, 232, 255, 0.901);
+    /* Brillo del video (1 es normal, 0.5 es más oscuro) */
+    --video-brightness: 1;
+}
+
+/* --- VIDEO DE FONDO --- */
+.video-background {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100vw;
+    height: 100vh;
+    z-index: -100;
+    /* Fondo absoluto */
+    overflow: hidden;
+    background-color: #ffffff;
+    /* Color de respaldo lila */
+}
+
+.video-bg__file {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    filter: brightness(var(--video-brightness)) contrast(1.1);
+    /* Mejora el impacto visual del video */
+}
+
+.video-bg__overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    /* Filtro lila/morado con transparencia */
+    background: linear-gradient(135deg,
+            var(--video-overlay-color-1),
+            var(--video-overlay-color-2));
+    mix-blend-mode: normal;
+    /* Mezcla el color con las luces del video */
+    z-index: 1;
+}
+
+/* Ajuste del Body para que no tape el video */
+body {
+    background-color: transparent !important;
+}

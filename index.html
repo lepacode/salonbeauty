@@ -1,0 +1,798 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="css/styles.css">
+    <link rel="stylesheet" href="css/video-bg.css">
+    <title>Elysian Beauty</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+
+</head>
+
+<body>
+    <!-- Particles Container -->
+    <div id="particles-container"></div>
+
+
+    <header class="header-container">
+        <!-- Top Header -->
+        <header class="top-header">
+            <a href="#" class="logo">
+                <img src="assets/imagenes/logo.svg" alt="Elysian Beauty Logo" class="logo-img">
+            </a>
+
+            <!-- Desktop Navigation -->
+            <nav class="header-nav">
+                <div class="header-nav-bg">
+                    <a href="#" class="nav-item active">
+                        <svg viewBox="0 0 24 24">
+                            <path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z" />
+                            <polyline points="9 22 9 12 15 12 15 22" />
+                        </svg>
+                        INICIO
+                    </a>
+                    <div class="nav-divider"></div>
+                    <a href="#sobrenos" class="nav-item">
+                        <svg viewBox="0 0 24 24">
+                            <path
+                                d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm0 18c-4.41 0-8-3.59-8-8s3.59-8 8-8 8 3.59 8 8-3.59 8-8 8z" />
+                            <path
+                                d="M12 6c-3.31 0-6 2.69-6 6s2.69 6 6 6 6-2.69 6-6-2.69-6-6-6zm0 10c-2.21 0-4-1.79-4-4s1.79-4 4-4 4 1.79 4 4-1.79 4-4 4z" />
+                        </svg>
+                        NOSOTROS
+                    </a>
+                    <div class="nav-divider"></div>
+                    <a href="#servicios" class="nav-item">
+                        <svg viewBox="0 0 24 24">
+                            <circle cx="12" cy="12" r="10" />
+                            <path d="M8 14s1.5 2 4 2 4-2 4-2" />
+                            <line x1="9" y1="9" x2="9.01" y2="9" />
+                            <line x1="15" y1="9" x2="15.01" y2="9" />
+                        </svg>
+                        SERVICIOS
+                    </a>
+                    <div class="nav-divider"></div>
+                    <a href="#galeria" class="nav-item">
+                        <svg viewBox="0 0 24 24">
+                            <polygon
+                                points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2" />
+                        </svg>
+                        GALERIA
+                    </a>
+                    <div class="nav-divider"></div>
+                    <a href="#testimonios" class="nav-item">
+                        <svg viewBox="0 0 24 24">
+                            <rect x="3" y="4" width="18" height="18" rx="2" ry="2" />
+                            <line x1="16" y1="2" x2="16" y2="6" />
+                            <line x1="8" y1="2" x2="8" y2="6" />
+                            <line x1="3" y1="10" x2="21" y2="10" />
+                        </svg>
+                        TESTIMONIOS
+                    </a>
+                    <div class="nav-divider"></div>
+                    <a href="#mapa" class="nav-item">
+                        <svg viewBox="0 0 24 24">
+                            <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z" />
+                            <polyline points="22,6 12,13 2,6" />
+                        </svg>
+                        UBICACION
+                    </a>
+                    <div class="nav-divider"></div>
+                    <a href="#contacto" class="nav-item">
+                        <svg viewBox="0 0 24 24">
+                            <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z" />
+                        </svg>
+                        CONTACTO
+                    </a>
+                </div>
+            </nav>
+
+            <!-- Hamburger Button -->
+            <button class="header-hamburger" id="headerHamburgerBtn" aria-label="Menú">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </header>
+
+        <!-- Mobile Menu Overlay -->
+        <div class="header-mobile-overlay" id="headerMobileOverlay"></div>
+
+        <!-- Mobile Menu -->
+        <nav class="header-mobile-menu" id="headerMobileMenu">
+            <a href="#" class="header-mobile-nav-item active">
+                <svg viewBox="0 0 24 24">
+                    <path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z" />
+                    <polyline points="9 22 9 12 15 12 15 22" />
+                </svg>
+                INICIO
+            </a>
+            <div class="header-mobile-divider"></div>
+            <a href="#sobrenos" class="header-mobile-nav-item">
+                <svg viewBox="0 0 24 24">
+                    <path
+                        d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm0 18c-4.41 0-8-3.59-8-8s3.59-8 8-8 8 3.59 8 8-3.59 8-8 8z" />
+                    <path
+                        d="M12 6c-3.31 0-6 2.69-6 6s2.69 6 6 6 6-2.69 6-6-2.69-6-6-6zm0 10c-2.21 0-4-1.79-4-4s1.79-4 4-4 4 1.79 4 4-1.79 4-4 4z" />
+                </svg>
+                NOSOTROS
+            </a>
+            <div class="header-mobile-divider"></div>
+            <a href="#servicios" class="header-mobile-nav-item">
+                <svg viewBox="0 0 24 24">
+                    <circle cx="12" cy="12" r="10" />
+                    <path d="M8 14s1.5 2 4 2 4-2 4-2" />
+                    <line x1="9" y1="9" x2="9.01" y2="9" />
+                    <line x1="15" y1="9" x2="15.01" y2="9" />
+                </svg>
+                SERVICIOS
+            </a>
+            <div class="header-mobile-divider"></div>
+            <a href="#galeria" class="header-mobile-nav-item">
+                <svg viewBox="0 0 24 24">
+                    <polygon
+                        points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2" />
+                </svg>
+                GALERIA
+            </a>
+            <div class="header-mobile-divider"></div>
+            <a href="#testimonios" class="header-mobile-nav-item">
+                <svg viewBox="0 0 24 24">
+                    <rect x="3" y="4" width="18" height="18" rx="2" ry="2" />
+                    <line x1="16" y1="2" x2="16" y2="6" />
+                    <line x1="8" y1="2" x2="8" y2="6" />
+                    <line x1="3" y1="10" x2="21" y2="10" />
+                </svg>
+                TESTIMONIOS
+            </a>
+            <div class="header-mobile-divider"></div>
+            <a href="#mapa" class="header-mobile-nav-item">
+                <svg viewBox="0 0 24 24">
+                    <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z" />
+                    <polyline points="22,6 12,13 2,6" />
+                </svg>
+                UBICACION
+            </a>
+            <div class="header-mobile-divider"></div>
+            <a href="#contacto" class="header-mobile-nav-item">
+                <svg viewBox="0 0 24 24">
+                    <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z" />
+                </svg>
+                CONTACTO
+            </a>
+        </nav>
+
+        <!-- Hero Section -->
+        <section class="hero-section">
+            <div class="hero-image-container">
+                <img src="assets/header/slide1.webp" alt="Beauty Services" class="hero-slide active">
+                <img src="assets/header/slide2.webp" alt="Beauty Services" class="hero-slide">
+                <img src="assets/header/slide3.webp" alt="Beauty Services" class="hero-slide">
+                <img src="assets/header/slide4.webp" alt="Beauty Services" class="hero-slide">
+            </div>
+
+            <div class="fabric-overlay"></div>
+
+            <!-- Content -->
+            <div class="hero-content">
+                <h1 class="slogan">
+                    REVELANDO TU<br>
+                    <span>RESPLANDOR INTERIOR</span>
+                </h1>
+                <div class="buttons-row">
+                    <a href="#" class="btn-hero btn-primary">VER SERVICIOS</a>
+                    <a href="#" class="btn-hero btn-secondary">RESERVAR TURNO</a>
+                </div>
+
+
+        </section>
+
+        <!-- Scroll Indicator -->
+        <a href="#sobrenos" class="hero-scroll-indicator" aria-label="Desplazarse hacia abajo">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                stroke-linejoin="round">
+                <polyline points="6 9 12 15 18 9"></polyline>
+            </svg>
+        </a>
+    </header>
+
+    <main>
+        <div class="video-background">
+            <video src="assets/video.mp4" class="video-bg__file" autoplay muted loop playsinline></video>
+            <div class="video-bg__overlay"></div>
+        </div>
+
+
+
+        <section class="sobrenos" id="sobrenos" aria-label="Sobre nosotros">
+            <div class="sobrenos__contenedor">
+                <!-- Columna de Información (Textos) -->
+                <div class="sobrenos__info">
+                    <div class="sobrenos__encabezado" id="sobrenos__encabezado">
+                        <span class="sobrenos__etiqueta">Sobre nosotros</span>
+                        <h2 class="sobrenos__titulo">Creamos experiencias que <span>inspiran</span></h2>
+                    </div>
+
+                    <div class="sobrenos__texto" id="sobrenos__texto">
+                        <p class="sobrenos__parrafo">
+                            Somos un colectivo de mentes creativas comprometidas con
+                            la excelencia. Cada proyecto es una oportunidad para
+                            superar expectativas y dejar huella.
+                        </p>
+                    </div>
+
+                    <div class="sobrenos__decorador" id="sobrenos__decorador">
+                        <span class="sobrenos__punto"></span>
+                        <span class="sobrenos__punto"></span>
+                        <span class="sobrenos__punto"></span>
+                    </div>
+                </div>
+
+                <!-- Columna de Cartas (Imágenes) -->
+                <div class="sobrenos__cartas" id="sobrenos__cartas">
+                    <div class="sobrenos__carta sobrenos__carta_uno" id="sobrenos__carta_uno">
+                        <img class="sobrenos__imagen" src="assets/imagenes/foto1.webp" alt="Foto 1" loading="lazy">
+                    </div>
+
+                    <div class="sobrenos__carta sobrenos__carta_dos" id="sobrenos__carta_dos">
+                        <img class="sobrenos__imagen" src="assets/imagenes/foto2.webp" alt="Foto 2" loading="lazy">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+
+
+
+        <section class="servicios" id="servicios">
+            <div class="servicios__container">
+
+                <!-- Encabezado -->
+                <header class="servicios__header" id="servicios__header">
+                    <span class="servicios__badge">Lo que hacemos</span>
+                    <h2 class="servicios__title">Nuestros Servicios</h2>
+                    <p class="servicios__subtitle">
+                        Tratamientos personalizados con tecnología de última generación
+                        para realzar tu belleza natural.
+                    </p>
+                    <div class="servicios__divider"></div>
+                </header>
+
+                <!-- Grid de cards -->
+                <div class="servicios__grid">
+
+                    <!-- Card 1 -->
+                    <article class="servicios__card">
+                        <div class="servicios__card-icon">
+                            <img src="assets/icons/tratamiento_facial.webp" alt="Servicio">
+                        </div>
+                        <h3 class="servicios__card-title">Tratamientos Faciales</h3>
+                        <p class="servicios__card-description">
+                            Limpieza profunda, hidratación intensa y rejuvenecimiento
+                        </p>
+                    </article>
+
+                    <!-- Card 2 -->
+                    <article class="servicios__card">
+                        <div class="servicios__card-icon">
+                            <img src="assets/icons/estetica_corporal.webp" alt="Servicio">
+                        </div>
+                        <h3 class="servicios__card-title">Estética Corporal</h3>
+                        <p class="servicios__card-description">
+                            Modelado, reducción de medidas y tonificación muscular
+                        </p>
+                    </article>
+
+                    <!-- Card 3 -->
+                    <article class="servicios__card">
+                        <div class="servicios__card-icon">
+                            <img src="assets/icons/depilacion_definitiva.webp" alt="Servicio">
+                        </div>
+                        <h3 class="servicios__card-title">Depilación Definitiva</h3>
+                        <p class="servicios__card-description">
+                            Láser de última generación con resultados duraderos
+                        </p>
+                    </article>
+
+                    <!-- Card 4 -->
+                    <article class="servicios__card">
+                        <div class="servicios__card-icon">
+                            <img src="assets/icons/manicura_pedicura.webp" alt="Servicio">
+                        </div>
+                        <h3 class="servicios__card-title">Manicura y Pedicura</h3>
+                        <p class="servicios__card-description">
+                            Cuidado detallado con productos de primera línea
+                        </p>
+                    </article>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- ============================================
+            SECTION ASISTENCIA — ¿Cómo asistir?
+        ============================================ -->
+        <section class="asistencia" id="asistencia">
+            <div class="asistencia__container">
+                <header class="asistencia__header" id="asistencia__header">
+                    <span class="asistencia__badge">Pasos a seguir</span>
+                    <h2 class="asistencia__title">¿Cómo asistir?</h2>
+                    <p class="asistencia__subtitle">Información importante para garantizar la mejor experiencia en tu
+                        cita</p>
+                    <div class="asistencia__divider"></div>
+                </header>
+
+                <div class="asistencia__grid">
+                    <!-- Card 1: Preparación -->
+                    <article class="asistencia__card">
+                        <div class="asistencia__card-header">
+                            <img src="assets/icons/preparacion.webp" alt="Preparación" class="asistencia__card-icon">
+                            <h3 class="asistencia__card-title">Preparación</h3>
+                        </div>
+                        <div class="asistencia__card-content">
+                            <p>Asistir sin maquillaje, rímel ni lifting de pestañas previo.</p>
+                        </div>
+                        <div class="asistencia__card-tab"></div>
+                    </article>
+
+                    <!-- Card 2: Reserva -->
+                    <article class="asistencia__card">
+                        <div class="asistencia__card-header">
+                            <img src="assets/icons/reserva.webp" alt="Reserva" class="asistencia__card-icon">
+                            <h3 class="asistencia__card-title">Reserva</h3>
+                        </div>
+                        <div class="asistencia__card-content">
+                            <p>Los trabajos los realizamos con cita previa, sin excepción</p>
+                        </div>
+                        <div class="asistencia__card-tab"></div>
+                    </article>
+
+                    <!-- Card 3: Compañía -->
+                    <article class="asistencia__card">
+                        <div class="asistencia__card-header">
+                            <img src="assets/icons/sin_acompanantes.webp" alt="Compañía" class="asistencia__card-icon">
+                            <h3 class="asistencia__card-title">Compañía</h3>
+                        </div>
+                        <div class="asistencia__card-content">
+                            <p>Por favor, asistir sin acompañantes ni mascotas al centro.</p>
+                        </div>
+                        <div class="asistencia__card-tab"></div>
+                    </article>
+
+                    <!-- Card 4: Puntualidad -->
+                    <article class="asistencia__card">
+                        <div class="asistencia__card-header">
+                            <img src="assets/icons/puntualidad.webp" alt="Puntualidad" class="asistencia__card-icon">
+                            <h3 class="asistencia__card-title">Puntualidad</h3>
+                        </div>
+                        <div class="asistencia__card-content">
+                            <p>Cancelación con 48hs de anticipación. Límite de espera: 10 min.</p>
+                        </div>
+                        <div class="asistencia__card-tab"></div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+
+        <section class="testimonio__seccion" id="testimonios">
+
+            <div class="testimonio__encabezado" id="testimonio__header">
+                <span class="testimonio__etiqueta">Lo que dicen nuestras clientas</span>
+                <h2 class="testimonio__titulo">Ellas confían en nosotras</h2>
+                <p class="testimonio__subtitulo">Cada visita es una experiencia de cuidado y bienestar pensada para vos
+                </p>
+                <div class="testimonio__divider"></div>
+            </div>
+
+            <div class="testimonio__carrusel-contenedor">
+                <button class="testimonio__flecha testimonio__flecha--izq" aria-label="Anterior">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                        stroke-linecap="round" stroke-linejoin="round">
+                        <polyline points="15 18 9 12 15 6"></polyline>
+                    </svg>
+                </button>
+
+                <div class="testimonio__pista-externa">
+                    <div class="testimonio__pista">
+
+                        <!-- Card 1 -->
+                        <article class="testimonio__card">
+                            <div class="testimonio__card-cuerpo">
+                                <div class="testimonio__estrellas" aria-label="5 estrellas">
+                                    <span class="testimonio__estrella">★</span><span
+                                        class="testimonio__estrella">★</span><span
+                                        class="testimonio__estrella">★</span><span
+                                        class="testimonio__estrella">★</span><span class="testimonio__estrella">★</span>
+                                </div>
+                                <blockquote class="testimonio__cita">
+                                    "Me hice las uñas en gel y quedaron impecables. La técnica es increíble y el
+                                    ambiente del local te hace sentir como en casa. ¡Ya agendé para el próximo mes!"
+                                </blockquote>
+                            </div>
+                            <footer class="testimonio__card-pie">
+                                <div class="testimonio__avatar testimonio__avatar--rosa">LC</div>
+                                <div class="testimonio__info-autora">
+                                    <span class="testimonio__nombre">Luciana Castillo</span>
+                                    <span class="testimonio__servicio">Manicura en gel</span>
+                                </div>
+                            </footer>
+                        </article>
+
+                        <!-- Card 2 -->
+                        <article class="testimonio__card">
+                            <div class="testimonio__card-cuerpo">
+                                <div class="testimonio__estrellas" aria-label="5 estrellas">
+                                    <span class="testimonio__estrella">★</span><span
+                                        class="testimonio__estrella">★</span><span
+                                        class="testimonio__estrella">★</span><span
+                                        class="testimonio__estrella">★</span><span class="testimonio__estrella">★</span>
+                                </div>
+                                <blockquote class="testimonio__cita">
+                                    "El tratamiento de keratina dejó mi cabello suavísimo y brillante. Se nota que usan
+                                    productos de calidad. ¡Volveré sí o sí!"
+                                </blockquote>
+                            </div>
+                            <footer class="testimonio__card-pie">
+                                <div class="testimonio__avatar testimonio__avatar--dorado">VS</div>
+                                <div class="testimonio__info-autora">
+                                    <span class="testimonio__nombre">Valentina Sosa</span>
+                                    <span class="testimonio__servicio">Keratina & alisado</span>
+                                </div>
+                            </footer>
+                        </article>
+
+                        <!-- Card 3 -->
+                        <article class="testimonio__card">
+                            <div class="testimonio__card-cuerpo">
+                                <div class="testimonio__estrellas" aria-label="5 estrellas">
+                                    <span class="testimonio__estrella">★</span><span
+                                        class="testimonio__estrella">★</span><span
+                                        class="testimonio__estrella">★</span><span
+                                        class="testimonio__estrella">★</span><span class="testimonio__estrella">★</span>
+                                </div>
+                                <blockquote class="testimonio__cita">
+                                    "La pedicura semipermanente me duró más de tres semanas perfecta. Un lujo de
+                                    atención, con masajito incluido. Totalmente recomendado."
+                                </blockquote>
+                            </div>
+                            <footer class="testimonio__card-pie">
+                                <div class="testimonio__avatar testimonio__avatar--verde">MR</div>
+                                <div class="testimonio__info-autora">
+                                    <span class="testimonio__nombre">Martina Ríos</span>
+                                    <span class="testimonio__servicio">Pedicura semipermanente</span>
+                                </div>
+                            </footer>
+                        </article>
+
+                        <!-- Card 4 -->
+                        <article class="testimonio__card">
+                            <div class="testimonio__card-cuerpo">
+                                <div class="testimonio__estrellas" aria-label="5 estrellas">
+                                    <span class="testimonio__estrella">★</span><span
+                                        class="testimonio__estrella">★</span><span
+                                        class="testimonio__estrella">★</span><span
+                                        class="testimonio__estrella">★</span><span class="testimonio__estrella">★</span>
+                                </div>
+                                <blockquote class="testimonio__cita">
+                                    "Fui por primera vez a teñirme y me explicaron todo antes de empezar. El resultado
+                                    fue exactamente lo que quería. ¡Me enamoré del lugar!"
+                                </blockquote>
+                            </div>
+                            <footer class="testimonio__card-pie">
+                                <div class="testimonio__avatar testimonio__avatar--lila">AG</div>
+                                <div class="testimonio__info-autora">
+                                    <span class="testimonio__nombre">Agustina Gómez</span>
+                                    <span class="testimonio__servicio">Coloración & tinte</span>
+                                </div>
+                            </footer>
+                        </article>
+
+                        <!-- Card 5 -->
+                        <article class="testimonio__card">
+                            <div class="testimonio__card-cuerpo">
+                                <div class="testimonio__estrellas" aria-label="5 estrellas">
+                                    <span class="testimonio__estrella">★</span><span
+                                        class="testimonio__estrella">★</span><span
+                                        class="testimonio__estrella">★</span><span
+                                        class="testimonio__estrella">★</span><span class="testimonio__estrella">★</span>
+                                </div>
+                                <blockquote class="testimonio__cita">
+                                    "El diseño de cejas que me hicieron cambió completamente mi cara. Las chicas son
+                                    super profesionales y atentas. ¡Cien por ciento recomendadas!"
+                                </blockquote>
+                            </div>
+                            <footer class="testimonio__card-pie">
+                                <div class="testimonio__avatar testimonio__avatar--rosa">SP</div>
+                                <div class="testimonio__info-autora">
+                                    <span class="testimonio__nombre">Sofía Pereyra</span>
+                                    <span class="testimonio__servicio">Diseño de cejas</span>
+                                </div>
+                            </footer>
+                        </article>
+
+                        <!-- Card 6 -->
+                        <article class="testimonio__card">
+                            <div class="testimonio__card-cuerpo">
+                                <div class="testimonio__estrellas" aria-label="5 estrellas">
+                                    <span class="testimonio__estrella">★</span><span
+                                        class="testimonio__estrella">★</span><span
+                                        class="testimonio__estrella">★</span><span
+                                        class="testimonio__estrella">★</span><span class="testimonio__estrella">★</span>
+                                </div>
+                                <blockquote class="testimonio__cita">
+                                    "Me hice el corte y brushing y quedé divina. El pelo me duró varios días perfecto.
+                                    El local es precioso y la atención, de primera. ¡Las adoro!"
+                                </blockquote>
+                            </div>
+                            <footer class="testimonio__card-pie">
+                                <div class="testimonio__avatar testimonio__avatar--dorado">CL</div>
+                                <div class="testimonio__info-autora">
+                                    <span class="testimonio__nombre">Carolina López</span>
+                                    <span class="testimonio__servicio">Corte & brushing</span>
+                                </div>
+                            </footer>
+                        </article>
+
+                    </div><!-- /.testimonio__pista -->
+                </div><!-- /.testimonio__pista-externa -->
+
+                <button class="testimonio__flecha testimonio__flecha--der" aria-label="Siguiente">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                        stroke-linecap="round" stroke-linejoin="round">
+                        <polyline points="9 18 15 12 9 6"></polyline>
+                    </svg>
+                </button>
+            </div><!-- /.testimonio__carrusel-contenedor -->
+
+            <div class="testimonio__puntos" role="tablist" aria-label="Navegación del carrusel"></div>
+
+        </section>
+
+
+        <section class="galeria" id="galeria">
+            <header class="galeria__header" id="galeria__header">
+                <span class="galeria__badge">Nuestros resultados</span>
+                <h2 class="galeria__title">Galería de fotos</h2>
+                <p class="galeria__subtitle">Explorá nuestros trabajos y transformaciones más recientes.</p>
+                <div class="galeria__divider"></div>
+            </header>
+            <div class="galeria__grid">
+                <div class="galeria__item galeria__item--large" data-index="0">
+                    <img src="assets/galeria/foto1.webp" alt="Foto 1">
+                </div>
+                <div class="galeria__item galeria__item--small" data-index="1">
+                    <img src="assets/galeria/foto7.webp" alt="Foto 7">
+                </div>
+                <div class="galeria__item galeria__item--tall" data-index="2">
+                    <img src="assets/galeria/foto3.webp" alt="Foto 3">
+                </div>
+                <div class="galeria__item galeria__item--large" data-index="3">
+                    <img src="assets/galeria/foto10.webp" alt="Foto 10">
+                </div>
+                <div class="galeria__item galeria__item--small" data-index="4">
+                    <img src="assets/galeria/foto8.webp" alt="Foto 8">
+                </div>
+                <div class="galeria__item galeria__item--tall" data-index="5">
+                    <img src="assets/galeria/foto2.webp" alt="Foto 2">
+                </div>
+                <div class="galeria__item galeria__item--small" data-index="6">
+                    <img src="assets/galeria/foto9.webp" alt="Foto 9">
+                </div>
+                <div class="galeria__item galeria__item--small" data-index="7">
+                    <img src="assets/galeria/foto4.webp" alt="Foto 4">
+                </div>
+                <div class="galeria__item galeria__item--small" data-index="8">
+                    <img src="assets/galeria/foto5.webp" alt="Foto 5">
+                </div>
+                <div class="galeria__item galeria__item--small" data-index="9">
+                    <img src="assets/galeria/foto6.webp" alt="Foto 6">
+                </div>
+            </div>
+        </section>
+
+
+
+
+        <section class="mapa" id="mapa">
+
+        </section>
+
+
+
+        <section id="contacto">
+            <div class="contacto__container">
+                <!-- ENCABEZADO -->
+                <header class="contacto__heading">
+                    <span class="contacto__badge">Contactanos</span>
+                    <p class="contacto__subtitle">
+                        Estamos aquí para ayudarte. Escríbenos y te responderemos a la
+                        brevedad.
+                    </p>
+                    <div class="contacto__divider"></div>
+                </header>
+
+                <!-- FORMULARIO -->
+                <div class="contacto__form-panel">
+                    <h3 class="contacto__form-title">Envíanos un mensaje</h3>
+
+                    <form class="contacto__form" id="contacto__form" novalidate>
+                        <div class="contacto__field">
+                            <label class="contacto__label" for="contacto__nombre">
+                                Nombre completo
+                            </label>
+                            <input class="contacto__input" type="text" id="contacto__nombre" name="nombre"
+                                placeholder="Tu nombre" required autocomplete="name" />
+                        </div>
+
+                        <div class="contacto__field">
+                            <label class="contacto__label" for="contacto__mensaje">
+                                Mensaje
+                            </label>
+                            <textarea class="contacto__textarea" id="contacto__mensaje" name="mensaje"
+                                placeholder="¿En qué podemos ayudarte?" required></textarea>
+                        </div>
+
+                        <button class="contacto__btn" type="submit" id="contacto__btn">
+                            <!-- Icono enviar -->
+                            <svg class="contacto__btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <line x1="22" y1="2" x2="11" y2="13"></line>
+                                <polygon points="22 2 15 22 11 13 2 9 22 2"></polygon>
+                            </svg>
+                            Enviar mensaje
+                        </button>
+
+                        <div class="contacto__message" id="contacto__message"></div>
+                    </form>
+                </div>
+
+                <!-- INFORMACIÓN DE CONTACTO -->
+                <div class="contacto__info-panel">
+                    <h3 class="contacto__info-title">Información de contacto</h3>
+
+                    <ul class="contacto__info-list">
+                        <!-- Dirección -->
+                        <li class="contacto__info-item">
+                            <div class="contacto__info-icon">
+                                <svg viewBox="0 0 24 24">
+                                    <path
+                                        d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z" />
+                                </svg>
+                            </div>
+                            <div class="contacto__info-content">
+                                <span class="contacto__info-label">Dirección</span>
+                                <span class="contacto__info-value">
+                                    Av. Principal 1234, Ciudad
+                                </span>
+                            </div>
+                        </li>
+
+                        <!-- Teléfono -->
+                        <li class="contacto__info-item">
+                            <div class="contacto__info-icon">
+                                <svg viewBox="0 0 24 24">
+                                    <path
+                                        d="M6.62 10.79a15.05 15.05 0 0 0 6.59 6.59l2.2-2.2a1 1 0 0 1 1.01-.24c1.12.37 2.33.57 3.58.57a1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.46.57 3.58a1 1 0 0 1-.24 1.01l-2.2 2.2z" />
+                                </svg>
+                            </div>
+                            <div class="contacto__info-content">
+                                <span class="contacto__info-label">Teléfono</span>
+                                <a class="contacto__info-link" href="tel:+5491112345678">
+                                    +54 9 11 1234-5678
+                                </a>
+                            </div>
+                        </li>
+
+                        <!-- Email -->
+                        <li class="contacto__info-item">
+                            <div class="contacto__info-icon">
+                                <svg viewBox="0 0 24 24">
+                                    <path
+                                        d="M20 4H4c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4-8 5-8-5V6l8 5 8-5v2z" />
+                                </svg>
+                            </div>
+                            <div class="contacto__info-content">
+                                <span class="contacto__info-label">Email</span>
+                                <a class="contacto__info-link" href="mailto:contacto@ejemplo.com">
+                                    contacto@ejemplo.com
+                                </a>
+                            </div>
+                        </li>
+
+                        <!-- Horario -->
+                        <li class="contacto__info-item">
+                            <div class="contacto__info-icon">
+                                <svg viewBox="0 0 24 24">
+                                    <path
+                                        d="M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20zm0 18a8 8 0 1 1 0-16 8 8 0 0 1 0 16zm.5-13H11v6l5.25 3.15.75-1.23-4.5-2.67V7z" />
+                                </svg>
+                            </div>
+                            <div class="contacto__info-content">
+                                <span class="contacto__info-label">Horario de atención</span>
+                                <span class="contacto__info-value">
+                                    Lunes a Viernes: 9:00 – 18:00<br />
+                                    Sábados: 9:00 – 13:00
+                                </span>
+                            </div>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+            </div>
+        </section>
+
+        <!-- Lightbox -->
+        <div class="galeria__lightbox" id="galeriaLightbox">
+            <button class="galeria__lightbox-cerrar" id="galeriaCerrar" aria-label="Cerrar"></button>
+            <button class="galeria__lightbox-flecha galeria__lightbox-flecha--prev" id="galeriaPrev"
+                aria-label="Anterior">
+                <svg viewBox="0 0 24 24">
+                    <polyline points="15 18 9 12 15 6"></polyline>
+                </svg>
+            </button>
+            <div class="galeria__lightbox-wrapper">
+                <img class="galeria__lightbox-img" id="galeriaImg" src="" alt="">
+            </div>
+            <button class="galeria__lightbox-flecha galeria__lightbox-flecha--next" id="galeriaNext"
+                aria-label="Siguiente">
+                <svg viewBox="0 0 24 24">
+                    <polyline points="9 18 15 12 9 6"></polyline>
+                </svg>
+            </button>
+            <div class="galeria__lightbox-contador" id="galeriaContador"></div>
+        </div>
+
+
+
+
+
+
+
+    </main>
+
+    <footer class="footer">
+        <div class="footer__container">
+            <div class="footer__content">
+                <div class="footer__brand">
+                    <a href="#" class="logo">
+                        <img src="assets/imagenes/logo.svg" alt="Elysian Beauty Logo" class="logo-img">
+                    </a>
+                    <p class="footer__slogan">Realza tu belleza natural con la elegancia que mereces.</p>
+                </div>
+
+                <div class="footer__social-section">
+                    <p class="footer__social-title">Síguenos en nuestras redes</p>
+                    <div class="footer__social-links">
+                        <a href="#" class="footer__social-link" aria-label="Instagram">
+                            <svg viewBox="0 0 24 24">
+                                <path
+                                    d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c.796 0 1.441.645 1.441 1.44s-.645 1.44-1.441 1.44c-.795 0-1.439-.645-1.439-1.44s.644-1.44 1.439-1.44z" />
+                            </svg>
+                        </a>
+                        <a href="#" class="footer__social-link" aria-label="Facebook">
+                            <svg viewBox="0 0 24 24">
+                                <path
+                                    d="M22.675 0h-21.35c-.732 0-1.325.593-1.325 1.325v21.351c0 .731.593 1.324 1.325 1.324h11.495v-9.294h-3.128v-3.622h3.128v-2.671c0-3.1 1.893-4.788 4.659-4.788 1.325 0 2.463.099 2.795.143v3.24l-1.918.001c-1.504 0-1.795.715-1.795 1.763v2.313h3.587l-.467 3.622h-3.12v9.293h6.116c.73 0 1.323-.593 1.323-1.325v-21.35c0-.732-.593-1.325-1.325-1.325z" />
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="footer__bottom">
+                <p>&copy; 2026 Todos los derechos reservados</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+
+</body>
+
+</html>
